@@ -7,6 +7,13 @@
   <language>en-us</language>
   <atom:link href="https://signetartists.com/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>What is an acoustic band, and is it quieter than an electric one?</title>
+    <link>https://signetartists.com/blog/acoustic-or-electric-band/</link>
+    <description>Acoustic or electric band for your event? What each one means, which is actually quieter, upright vs electric bass, and how Colorado volume limits change the choice.</description>
+    <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+    <guid>https://signetartists.com/blog/acoustic-or-electric-band/</guid>
+  </item>
+  <item>
     <title>Do you tip the band? Meals, drinks and tip jars</title>
     <link>https://signetartists.com/blog/do-you-tip-the-band/</link>
     <description>Should you tip the band, feed them or buy them drinks? What's expected at a Colorado wedding or company party, and how state liquor law treats drinks for performers.</description>
@@ -138,13 +145,6 @@
     <description>Award-winning Denver country and Americana singer-songwriter Meghan Clarisse joins Signet Artists. Book her solo, as a duo or with her five-piece band.</description>
     <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
     <guid>https://signetartists.com/blog/meghan-clarisse-joins-signet-artists/</guid>
-  </item>
-  <item>
-    <title>How much sound system does an event need?</title>
-    <link>https://signetartists.com/blog/how-much-sound-system-does-an-event-need/</link>
-    <description>What wattage actually buys, why speaker placement matters more, and why the outlet behind the band must be on its own circuit, away from the coffee urn.</description>
-    <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-    <guid>https://signetartists.com/blog/how-much-sound-system-does-an-event-need/</guid>
   </item>
 </channel>
 </rss>
