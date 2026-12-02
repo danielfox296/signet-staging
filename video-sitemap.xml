@@ -661,4 +661,16 @@
       <video:publication_date>2026-12-01</video:publication_date>
     </video:video>
   </url>
+  <url>
+    <loc>https://signetartists.com/video/jazz-duo-guitar-upright-bass-studio/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <video:video>
+      <video:thumbnail_loc>https://signetartists.com/img/yt/NR04e9HkPuM.jpg</video:thumbnail_loc>
+      <video:title>Jazz duo on guitar and upright bass, filmed in the studio</video:title>
+      <video:description>Here&#x27;s a longer look at our jazz duo, two players in dark suits trading standards on guitar and upright bass.</video:description>
+      <video:player_loc>https://www.youtube-nocookie.com/embed/NR04e9HkPuM</video:player_loc>
+      <video:duration>165</video:duration>
+      <video:publication_date>2026-12-01</video:publication_date>
+    </video:video>
+  </url>
 </urlset>
