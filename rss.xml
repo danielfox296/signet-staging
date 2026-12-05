@@ -7,6 +7,13 @@
   <language>en-us</language>
   <atom:link href="https://signetartists.com/rss.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>How to pay a band through your company</title>
+    <link>https://signetartists.com/blog/how-to-pay-a-band-through-your-company/</link>
+    <description>How to pay a band or musician through your company's accounts payable: the contract, insurance certificate, W-9 and invoice, purchase orders, and the 2026 1099 threshold.</description>
+    <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+    <guid>https://signetartists.com/blog/how-to-pay-a-band-through-your-company/</guid>
+  </item>
+  <item>
     <title>What is an acoustic band, and is it quieter than an electric one?</title>
     <link>https://signetartists.com/blog/acoustic-or-electric-band/</link>
     <description>Acoustic or electric band for your event? What each one means, which is actually quieter, upright vs electric bass, and how Colorado volume limits change the choice.</description>
@@ -138,13 +145,6 @@
     <description>Why live music sounds harsh in a glass venue and muddy in a carpeted one, what echo does to speeches, and a clap test any planner can do.</description>
     <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
     <guid>https://signetartists.com/blog/what-your-venue-does-to-the-sound/</guid>
-  </item>
-  <item>
-    <title>Meghan Clarisse joins Signet Artists</title>
-    <link>https://signetartists.com/blog/meghan-clarisse-joins-signet-artists/</link>
-    <description>Award-winning Denver country and Americana singer-songwriter Meghan Clarisse joins Signet Artists. Book her solo, as a duo or with her five-piece band.</description>
-    <pubDate>Sat, 07 Nov 2026 00:00:00 +0000</pubDate>
-    <guid>https://signetartists.com/blog/meghan-clarisse-joins-signet-artists/</guid>
   </item>
 </channel>
 </rss>
