@@ -103,6 +103,9 @@ body:has(.fx) { background: #121212; }
 .fx-choices--row { grid-template-columns: repeat(3, 1fr); }
 .fx-sub { margin-top: 1.9rem; padding-top: 1.4rem; font-size: 1.1rem; font-weight: 600; color: var(--fx-ink); }
 .fx-sub + .fx-choices { margin-top: 0.8rem; }
+.fx-pair fieldset { margin-top: 2rem; }
+.fx-pair fieldset + fieldset { margin-top: 2.25rem; }
+.fx-pair .fx-sub { margin: 0; padding: 0; font-size: 1.15rem; font-weight: 600; color: var(--fx-soft); }
 .fx-choice { position: relative; display: block; cursor: pointer; -webkit-tap-highlight-color: transparent; }
 .fx-choice input { position: absolute; opacity: 0; width: 1px; height: 1px; }
 .fx-choice span {
@@ -173,7 +176,7 @@ body:has(.fx) { background: #121212; }
  .fx-stars svg { width: 3rem; height: 3rem; }
  .fx-tip { padding: 2.25rem 2.5rem; }
 }
-@media (max-width: 420px) { .fx-choices--row { grid-template-columns: 1fr; } .fx-choices--row .fx-choice span { justify-content: space-between; } .fx-choices--row .fx-choice span::after { display: block; } }
+@media (max-width: 420px) { .fx-choices--row { grid-template-columns: 1fr; } .fx-choices--row .fx-choice:first-child { order: 3; } .fx-choices--row .fx-choice:last-child { order: -1; } .fx-choices--row .fx-choice span { justify-content: space-between; } .fx-choices--row .fx-choice span::after { display: block; } }
 @media (prefers-reduced-motion: reduce) {
  .fx *, .fx *::before, .fx *::after { animation-duration: 0.01ms !important; animation-delay: 0s !important; transition-duration: 0.01ms !important; }
  .fx-spark { display: none; }
@@ -274,9 +277,9 @@ body:has(.fx) { background: #121212; }
     <fieldset>
      <legend class="fx-q">Would you book Signet again?</legend>
      <div class="fx-choices fx-choices--row">
-      <label class="fx-choice"><input type="radio" name="Book again" value="Yes"><span>Yes</span></label>
-      <label class="fx-choice"><input type="radio" name="Book again" value="Maybe"><span>Maybe</span></label>
       <label class="fx-choice"><input type="radio" name="Book again" value="No"><span>No</span></label>
+      <label class="fx-choice"><input type="radio" name="Book again" value="Maybe"><span>Maybe</span></label>
+      <label class="fx-choice"><input type="radio" name="Book again" value="Yes"><span>Yes</span></label>
      </div>
     </fieldset>
     <label class="fx-check"><input type="checkbox" name="Share with the musicians" value="Yes"><span>You can share my answers with the musicians</span></label>
@@ -329,22 +332,25 @@ body:has(.fx) { background: #121212; }
     <div class="fx-field"><textarea class="fx-text" id="a-info" name="Info they needed" rows="5" aria-describedby="a-info-h"></textarea></div>
    </section>
    <section class="fx-step" data-step hidden>
+    <h2 class="fx-q">Would you play&hellip;</h2>
+    <div class="fx-pair">
     <fieldset>
-     <legend class="fx-q">Would you play for this client again?</legend>
+     <legend class="fx-sub">For this client again?</legend>
      <div class="fx-choices fx-choices--row">
-      <label class="fx-choice"><input type="radio" name="Play this client again" value="Yes"><span>Yes</span></label>
-      <label class="fx-choice"><input type="radio" name="Play this client again" value="Maybe"><span>Maybe</span></label>
       <label class="fx-choice"><input type="radio" name="Play this client again" value="No"><span>No</span></label>
+      <label class="fx-choice"><input type="radio" name="Play this client again" value="Maybe"><span>Maybe</span></label>
+      <label class="fx-choice"><input type="radio" name="Play this client again" value="Yes"><span>Yes</span></label>
      </div>
     </fieldset>
     <fieldset>
      <legend class="fx-sub">At this venue again?</legend>
      <div class="fx-choices fx-choices--row">
-      <label class="fx-choice"><input type="radio" name="Play this venue again" value="Yes"><span>Yes</span></label>
-      <label class="fx-choice"><input type="radio" name="Play this venue again" value="Maybe"><span>Maybe</span></label>
       <label class="fx-choice"><input type="radio" name="Play this venue again" value="No"><span>No</span></label>
+      <label class="fx-choice"><input type="radio" name="Play this venue again" value="Maybe"><span>Maybe</span></label>
+      <label class="fx-choice"><input type="radio" name="Play this venue again" value="Yes"><span>Yes</span></label>
      </div>
     </fieldset>
+    </div>
    </section>
    <section class="fx-step" data-step data-last hidden>
     <label class="fx-q" for="a-moment">A moment from the night worth telling?</label>
