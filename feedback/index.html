@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-zu1JXCl5PaN6K0iZFa1xloetnPlS9HM//+42uNRsX2M=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-+bW+zP7AmxdIs3XKn4NDwtm9ZPwFZLHS6b0vi4HJFRE=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#121212">
   <title>Event feedback | Signet Artists</title>
@@ -54,13 +54,14 @@ body:has(.fx) { background: #121212; }
 .fx *, .fx *::before, .fx *::after { box-sizing: border-box; }
 .fx [hidden] { display: none !important; }
 .fx .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.fx-top { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; padding: 1.5rem 1.25rem 0; }
+.fx-top { display: flex; flex-direction: column; align-items: center; gap: 1.1rem; padding: 2rem 1.75rem 0; }
 .fx-logo { width: 7.5rem; height: auto; display: block; }
-.fx-bar { width: min(100%, 36rem); height: 4px; border-radius: 4px; background: var(--fx-line); overflow: hidden; opacity: 0; transition: opacity 0.4s var(--fx-ease); }
+.fx-bar { width: min(100%, 32rem); height: 4px; border-radius: 4px; background: var(--fx-line); overflow: hidden; opacity: 0; transition: opacity 0.4s var(--fx-ease); }
 .fx-bar.is-on { opacity: 1; }
 .fx-bar span { display: block; height: 100%; width: 0; border-radius: 4px; background: var(--fx-accent); transition: width 0.6s var(--fx-ease); }
-.fx-stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 2rem 1.25rem 2rem; }
-.fx-form, .fx-done, .fx-wait { width: min(100%, 36rem); }
+.fx-stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 2.5rem 1.75rem calc(4.5rem + env(safe-area-inset-bottom)); }
+.fx-col { width: min(100%, 32rem); }
+.fx-form, .fx-done, .fx-wait { width: 100%; }
 .fx-step { animation: fx-in 0.45s var(--fx-ease) both; }
 .fx-step.is-back { animation-name: fx-in-back; }
 .fx-step.is-leaving { animation: fx-out 0.18s ease-in both; }
@@ -122,8 +123,11 @@ body:has(.fx) { background: #121212; }
 .fx-quote { margin: 1.4rem 0 0; padding: 1.1rem 1.25rem; border-left: 3px solid var(--fx-accent); background: var(--fx-card); border-radius: 0 12px 12px 0; font-size: 1.1rem; line-height: 1.55; color: var(--fx-soft); font-style: italic; white-space: pre-line; }
 .fx-check { display: flex; gap: 0.8rem; align-items: flex-start; margin-top: 1.9rem; cursor: pointer; font-size: 1.0625rem; line-height: 1.45; color: var(--fx-soft); }
 .fx-check input { flex: none; width: 1.35rem; height: 1.35rem; margin: 0.1rem 0 0; accent-color: var(--fx-accent); cursor: pointer; }
-.fx-nav { position: sticky; bottom: 0; display: flex; justify-content: center; padding: 0.9rem 1.25rem calc(0.9rem + env(safe-area-inset-bottom)); background: linear-gradient(to top, var(--fx-bg) 70%, rgba(18, 18, 18, 0)); }
-.fx-nav__in { width: min(100%, 36rem); display: flex; align-items: center; gap: 1rem; }
+.fx-nav { margin-top: 2.75rem; padding-top: 1.5rem; border-top: 1px solid var(--fx-line); }
+.fx-nav__in { display: flex; align-items: center; gap: 1rem; }
+#fx-next { transition: background-color 0.2s, transform 0.15s, box-shadow 0.3s; }
+#fx-next.is-ready { box-shadow: 0 0 0 5px var(--fx-accent-wash), 0 6px 22px rgba(224, 119, 107, 0.28); animation: fx-nudge 1.4s var(--fx-ease) 2; }
+@keyframes fx-nudge { 0%, 100% { transform: none; } 30% { transform: translateY(-2px) scale(1.04); } 60% { transform: none; } }
 .fx-count { margin-right: auto; font-size: 0.95rem; color: var(--fx-faint); font-variant-numeric: tabular-nums; }
 .fx-btn {
  display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 3.25rem; padding: 0.75rem 1.6rem;
@@ -163,7 +167,8 @@ body:has(.fx) { background: #121212; }
 .fx-small { margin: 0.8rem 0 0; font-size: 0.9rem; color: var(--fx-faint); }
 .fx-review { margin-top: 1.25rem; }
 @media (min-width: 640px) {
- .fx-top { padding-top: 2.25rem; }
+ .fx-top { padding-top: 2.75rem; }
+ .fx-stage { padding: 3rem 2rem 8rem; }
  .fx-stars label { width: 3.9rem; height: 3.9rem; }
  .fx-stars svg { width: 3rem; height: 3rem; }
  .fx-tip { padding: 2.25rem 2.5rem; }
@@ -181,6 +186,7 @@ body:has(.fx) { background: #121212; }
   <div class="fx-bar" aria-hidden="true"><span></span></div>
  </header>
  <div class="fx-stage">
+ <div class="fx-col">
   <div class="fx-wait" id="fx-wait" role="status">
    <p class="fx-p">Opening your event</p>
    <div class="fx-dots" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -363,14 +369,15 @@ body:has(.fx) { background: #121212; }
    </div>
    <p class="fx-review" id="fx-review" hidden><a class="fx-btn fx-btn--line" id="fx-review-link" href="#" rel="noopener" target="_blank">Leave a Google review</a></p>
   </div>
+   <nav class="fx-nav" id="fx-nav" aria-label="Steps" hidden>
+   <div class="fx-nav__in">
+    <span class="fx-count" id="fx-count"></span>
+    <button type="button" class="fx-btn fx-btn--quiet" id="fx-back">Back</button>
+    <button type="button" class="fx-btn" id="fx-next">Continue</button>
+   </div>
+  </nav>
  </div>
- <nav class="fx-nav" id="fx-nav" aria-label="Steps" hidden>
-  <div class="fx-nav__in">
-   <span class="fx-count" id="fx-count"></span>
-   <button type="button" class="fx-btn fx-btn--quiet" id="fx-back">Back</button>
-   <button type="button" class="fx-btn" id="fx-next">Continue</button>
-  </div>
- </nav>
+ </div>
 </div>
 <script>
 (function () {
@@ -491,6 +498,7 @@ body:has(.fx) { background: #121212; }
      quote.textContent = '“' + pick + '”';
      quote.hidden = !pick;
     }
+    next.classList.remove('is-ready');
     label();
     var f = s.querySelector('legend, .fx-q, h1');
     var first = s.querySelector('input:not([type=radio]):not([type=checkbox]):not([name=_honey]), textarea');
@@ -543,9 +551,8 @@ body:has(.fx) { background: #121212; }
   form.addEventListener('change', function (e) {
    label(); save();
    var s = steps[at];
-   if (pointer && e.target.type === 'radio' && s.hasAttribute('data-auto')) {
-    pointer = false;
-    setTimeout(function () { if (steps[at] === s) move(1); }, calm ? 250 : 700);
+   if (e.target.type === 'radio' && s.hasAttribute('data-auto')) {
+    next.classList.remove('is-ready'); void next.offsetWidth; next.classList.add('is-ready');
    }
   });
 
