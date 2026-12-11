@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-+bW+zP7AmxdIs3XKn4NDwtm9ZPwFZLHS6b0vi4HJFRE=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-N9dTTAuhRnTLQIct1FYXaWL0si9C395FK18tI4yvFYo=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#121212">
   <title>Event feedback | Signet Artists</title>
@@ -284,7 +284,7 @@ body:has(.fx) { background: #121212; }
     </fieldset>
     <label class="fx-check"><input type="checkbox" name="Share with the musicians" value="Yes"><span>You can share my answers with the musicians</span></label>
    </section>
-   <p class="fx-err" data-fx-err role="alert" hidden>That didn&rsquo;t send. Please try again, or write to <a href="mailto:hello@signetartists.com">hello@signetartists.com</a>.</p>
+   <p class="fx-err" data-fx-err role="alert" hidden>That didn&rsquo;t send, but your answers are still here. Please tap Send again, or write to <a href="mailto:hello@signetartists.com">hello@signetartists.com</a>.</p>
   </form>
   <form class="fx-form" id="fx-act" novalidate hidden>
    <div class="sr" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off" value=""></label></div>
@@ -357,7 +357,7 @@ body:has(.fx) { background: #121212; }
     <div class="fx-field"><textarea class="fx-text" id="a-moment" name="A moment worth telling" rows="5"></textarea></div>
     <div class="fx-field"><label class="fx-label" for="a-else">Anything else we should know for next time?</label><textarea class="fx-text" id="a-else" name="Anything else" rows="4"></textarea></div>
    </section>
-   <p class="fx-err" data-fx-err role="alert" hidden>That didn&rsquo;t send. Please try again, or write to <a href="mailto:hello@signetartists.com">hello@signetartists.com</a>.</p>
+   <p class="fx-err" data-fx-err role="alert" hidden>That didn&rsquo;t send, but your answers are still here. Please tap Send again, or write to <a href="mailto:hello@signetartists.com">hello@signetartists.com</a>.</p>
   </form>
   <div class="fx-done" id="fx-done" hidden tabindex="-1">
    <div class="fx-mark" aria-hidden="true">
@@ -370,7 +370,7 @@ body:has(.fx) { background: #121212; }
     <svg class="fx-tip__icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
     <h2>A tip for the musicians, if you&rsquo;d like</h2>
     <p class="fx-p" id="fx-tip-text">Totally optional. If the music made your night, you can leave a little extra for the players. You pick the amount.</p>
-    <a class="fx-btn" id="fx-tip-link" href="https://buy.stripe.com/eVq8wQaeSb2pfAE67Debu05" rel="noopener" target="_blank">Leave a tip</a>
+    <a class="fx-btn" id="fx-tip-link" href="https://buy.stripe.com/eVq8wQaeSb2pfAE67Debu05" rel="noopener noreferrer" target="_blank">Leave a tip</a>
     <p class="fx-small">Opens a Stripe checkout page in a new tab.</p>
    </div>
    <p class="fx-review" id="fx-review" hidden><a class="fx-btn fx-btn--line" id="fx-review-link" href="#" rel="noopener" target="_blank">Leave a Google review</a></p>
@@ -392,7 +392,9 @@ body:has(.fx) { background: #121212; }
  var TIP = 'https://buy.stripe.com/eVq8wQaeSb2pfAE67Debu05';
  var $ = function (id) { return document.getElementById(id); };
  var all = function (el, sel) { return Array.prototype.slice.call(el.querySelectorAll(sel)); };
- var code = (location.hash || '').replace(/^#/, '').replace(/[^A-Za-z0-9_-]/g, '');
+ // The link's code is in ?c= (safe through mail scanners); #code still works.
+ var q = /[?&](?:c|t)=([A-Za-z0-9_-]+)/.exec(location.search || '');
+ var code = ((q && q[1]) || (location.hash || '').replace(/^#/, '')).replace(/[^A-Za-z0-9_-]/g, '');
  var calm = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
  var bar = document.querySelector('.fx-bar');
  var fill = bar.querySelector('span');
@@ -402,12 +404,29 @@ body:has(.fx) { background: #121212; }
  function fail() {
   $('fx-wait').innerHTML = '<h1 class="fx-title">This link isn&rsquo;t working</h1><p class="fx-p">It may have expired. Write to <a href="mailto:hello@signetartists.com">hello@signetartists.com</a> and we&rsquo;ll send a fresh one.</p>';
  }
- if (!code || !window.fetch || !window.URLSearchParams) { fail(); return; }
+ function offline() {
+  $('fx-wait').innerHTML = '<h1 class="fx-title">We couldn&rsquo;t open your event</h1><p class="fx-p">The connection may be slow. Please try again in a moment.</p><p><button type="button" class="fx-btn" id="fx-retry">Try again</button></p><p class="fx-small">Still stuck? Write to <a href="mailto:hello@signetartists.com">hello@signetartists.com</a>.</p>';
+  $('fx-retry').addEventListener('click', function () { location.reload(); });
+ }
+ // fetch with a time limit, so a slow server never leaves someone waiting forever
+ function timed(url, opts, ms) {
+  opts = opts || {};
+  var ctl = window.AbortController ? new AbortController() : null;
+  if (ctl) opts.signal = ctl.signal;
+  return new Promise(function (ok, no) {
+   var t = setTimeout(function () { if (ctl) ctl.abort(); no(new Error('slow')); }, ms);
+   fetch(url, opts).then(function (r) { clearTimeout(t); ok(r); }, function (e) { clearTimeout(t); no(e); });
+  });
+ }
+ if (!code || !window.fetch || !window.URLSearchParams || !window.Promise) { fail(); return; }
 
- fetch(ENDPOINT + '?t=' + encodeURIComponent(code))
-  .then(function (r) { return r.json(); })
-  .then(function (ev) { if (!ev || !ev.ok) { fail(); return; } start(ev); })
-  .catch(fail);
+ function load(tries) {
+  timed(ENDPOINT + '?t=' + encodeURIComponent(code), {}, 15000)
+   .then(function (r) { return r.json(); })
+   .then(function (ev) { if (!ev || !ev.ok) { fail(); return; } start(ev); })
+   .catch(function () { if (tries > 0) setTimeout(function () { load(tries - 1); }, 1500); else offline(); });
+ }
+ load(1);
 
  function start(ev) {
   var isAct = ev.role === 'act';
@@ -519,8 +538,21 @@ body:has(.fx) { background: #121212; }
    var i = at + dir;
    while (i > 0 && i < steps.length && skip(steps[i])) i += dir;
    if (i < 0 || i >= steps.length) return;
+   if (dir > 0 && history.pushState) { try { history.pushState({ fx: i }, ''); } catch (e) {} }
+   else if (dir < 0 && history.state && history.state.fx > 0 && !popping) { history.back(); return; }
    show(i, dir);
   }
+  // The browser's back button (or a swipe back) steps back through the questions.
+  var popping = false;
+  if (history.replaceState) { try { history.replaceState({ fx: 0 }, ''); } catch (e) {} }
+  window.addEventListener('popstate', function (e) {
+   if (form.hidden || sending) return;
+   var i = e.state && typeof e.state.fx === 'number' ? e.state.fx : 0;
+   if (i === at) return;
+   popping = true;
+   show(Math.max(0, Math.min(i, steps.length - 1)), i < at ? -1 : 1);
+   popping = false;
+  });
   function forward() {
    var s = steps[at];
    var need = s.querySelector('[required]');
@@ -571,7 +603,7 @@ body:has(.fx) { background: #121212; }
    var err = form.querySelector('[data-fx-err]');
    err.hidden = true;
    sending = true; next.disabled = true; label();
-   fetch(ENDPOINT, { method: 'POST', body: data })
+   timed(ENDPOINT, { method: 'POST', body: data }, 30000)
     .then(function (r) { return r.json(); })
     .then(function (j) {
      if (!j || !j.ok) throw new Error('no');
