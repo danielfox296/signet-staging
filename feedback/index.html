@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-JtEcAKwz2cdLUxJKReU53ZeEBFNTr6YH0cZDNQAjB7Q=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-zu1JXCl5PaN6K0iZFa1xloetnPlS9HM//+42uNRsX2M=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#121212">
   <title>Event feedback | Signet Artists</title>
@@ -67,7 +67,6 @@ body:has(.fx) { background: #121212; }
 @keyframes fx-in { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
 @keyframes fx-in-back { from { opacity: 0; transform: translateY(-18px); } to { opacity: 1; transform: none; } }
 @keyframes fx-out { to { opacity: 0; transform: translateY(-10px); } }
-.fx-kicker { margin: 0 0 0.9rem; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fx-accent-hi); }
 .fx-title { margin: 0; font-family: var(--display, inherit); font-weight: 700; font-size: clamp(2.1rem, 7vw, 3.1rem); line-height: 1.05; letter-spacing: -0.01em; color: var(--fx-ink); text-wrap: balance; }
 .fx-q { margin: 0; padding: 0; font-family: var(--display, inherit); font-weight: 650; font-size: clamp(1.5rem, 5vw, 2.05rem); line-height: 1.18; color: var(--fx-ink); text-wrap: balance; }
 .fx-p { margin: 1.1rem 0 0; font-size: 1.075rem; line-height: 1.6; color: var(--fx-soft); }
@@ -115,9 +114,11 @@ body:has(.fx) { background: #121212; }
 .fx-choices--row .fx-choice span::after { display: none; }
 .fx-choice:hover span { border-color: var(--fx-soft); }
 .fx-choice:active span { transform: scale(0.98); }
-.fx-choice input:checked + span { border-color: var(--fx-accent); background: var(--fx-accent-wash); }
+.fx-choice input:checked + span { border-color: var(--fx-accent); background: var(--fx-accent-wash); color: var(--fx-ink); font-weight: 600; box-shadow: inset 0 0 0 1px var(--fx-accent); }
 .fx-choice input:checked + span::after { border-color: var(--fx-accent); background: var(--fx-accent); box-shadow: inset 0 0 0 3px var(--fx-card); }
 .fx-choice input:focus-visible + span { box-shadow: 0 0 0 3px var(--fx-ink); }
+.fx-choice input:checked:focus-visible + span { box-shadow: inset 0 0 0 1px var(--fx-accent), 0 0 0 3px var(--fx-ink); }
+.fx [tabindex="-1"]:focus { outline: none; }
 .fx-quote { margin: 1.4rem 0 0; padding: 1.1rem 1.25rem; border-left: 3px solid var(--fx-accent); background: var(--fx-card); border-radius: 0 12px 12px 0; font-size: 1.1rem; line-height: 1.55; color: var(--fx-soft); font-style: italic; white-space: pre-line; }
 .fx-check { display: flex; gap: 0.8rem; align-items: flex-start; margin-top: 1.9rem; cursor: pointer; font-size: 1.0625rem; line-height: 1.45; color: var(--fx-soft); }
 .fx-check input { flex: none; width: 1.35rem; height: 1.35rem; margin: 0.1rem 0 0; accent-color: var(--fx-accent); cursor: pointer; }
@@ -187,7 +188,6 @@ body:has(.fx) { background: #121212; }
   <form class="fx-form" id="fx-client" novalidate hidden>
    <div class="sr" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off" value=""></label></div>
    <section class="fx-step" data-step data-welcome hidden>
-    <p class="fx-kicker">Signet Artists</p>
     <h1 class="fx-title" data-fx-title>How did it go?</h1>
     <p class="fx-where" data-fx-where>Your event</p>
     <p class="fx-p" data-fx-lede></p>
@@ -280,7 +280,6 @@ body:has(.fx) { background: #121212; }
   <form class="fx-form" id="fx-act" novalidate hidden>
    <div class="sr" aria-hidden="true"><label>Leave this empty <input type="text" name="_honey" tabindex="-1" autocomplete="off" value=""></label></div>
    <section class="fx-step" data-step data-welcome hidden>
-    <p class="fx-kicker">Signet Artists</p>
     <h1 class="fx-title" data-fx-title>How did it go?</h1>
     <p class="fx-where" data-fx-where>Your event</p>
     <p class="fx-p" data-fx-lede></p>
@@ -485,7 +484,7 @@ body:has(.fx) { background: #121212; }
     nav.hidden = welcome;
     bar.classList.toggle('is-on', !welcome);
     var q = questions(), n = q.indexOf(s) + 1;
-    fill.style.width = welcome ? '0' : Math.round(((n - 1) / q.length) * 100) + '%';
+    fill.style.width = welcome ? '0' : Math.round((n / (q.length + 1)) * 100) + '%';
     count.textContent = welcome ? '' : n + ' of ' + q.length;
     if (s.hasAttribute('data-needs-words')) {
      var w = words(), quote = s.querySelector('[data-fx-quote]'), pick = w[1] || w[0] || w[2];
