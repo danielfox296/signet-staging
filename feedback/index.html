@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-eDLnwwL6b+sqIsmdqWcrq4lp/8EYgRVwNEyC8eorH8w=' 'sha256-C7CJn6NxP0rQMdG8LEh8GNDRPePXGBAW+iYU2C+ANZ8=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-eDLnwwL6b+sqIsmdqWcrq4lp/8EYgRVwNEyC8eorH8w=' 'sha256-NkbOONAYfgSE48PzEwUWEUHqA0spOdzCdYZ+kg2o3Pg=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#121212">
   <title>Event feedback | Signet Artists</title>
@@ -57,6 +57,8 @@
 .fb-stars input:focus-visible + label { outline: 2px solid var(--ink); outline-offset: 2px; }
 .fb-stars .fb-scale { display: block; margin-top: 0.35rem; font-size: 0.85rem; color: var(--ink-faint); }
 .fb-done h2 { margin-top: 0; }
+.fb-tip { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--rule-strong); }
+.fb-tip__title { margin: 0 0 0.75rem; font-size: 1.25rem; }
 .fb [hidden] { display: none !important; }
 </style>
 <section class="section section--top">
@@ -223,6 +225,11 @@
    <div class="fb-done" id="fb-done" hidden tabindex="-1">
     <p class="prose" id="fb-done-text">We read every answer.</p>
     <p class="btn-row" id="fb-review" hidden><a class="btn btn--outline" id="fb-review-link" href="#" rel="noopener" target="_blank">Leave a Google review</a></p>
+    <div class="fb-tip" id="fb-tip" hidden>
+     <h2 class="fb-tip__title">A tip for the musicians, if you&rsquo;d like</h2>
+     <p class="prose" id="fb-tip-text">Totally optional. If the music made your night, you can leave a little extra for the players. You pick the amount.</p>
+     <p class="btn-row"><a class="btn btn--outline" id="fb-tip-link" href="https://buy.stripe.com/eVq8wQaeSb2pfAE67Debu05" rel="noopener" target="_blank">Leave a tip</a></p>
+    </div>
    </div>
   </div>
  </div>
@@ -231,6 +238,7 @@
 (function () {
  'use strict';
  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbwUaWGMIHZMVLi6p_8vVxTFJNHPfyuXG0G1F4rCAqJYovBAD9r4Jxm3ANivuw_zCXCYnQ/exec';
+ var TIP = 'https://buy.stripe.com/eVq8wQaeSb2pfAE67Debu05';
  var $ = function (id) { return document.getElementById(id); };
  var code = (location.hash || '').replace(/^#/, '').replace(/[^A-Za-z0-9_-]/g, '');
  var opened = Date.now();
@@ -292,6 +300,11 @@
      if (ev.role === 'client' && ev.review) {
       $('fb-review-link').href = ev.review;
       $('fb-review').hidden = false;
+     }
+     if (ev.role === 'client') {
+      if (ev.act) $('fb-tip-text').textContent = 'Totally optional. If ' + ev.act + ' made your night, you can leave a little extra for the players. You pick the amount.';
+      $('fb-tip-link').href = TIP + '?client_reference_id=' + encodeURIComponent(code);
+      $('fb-tip').hidden = false;
      }
      $('fb-done').hidden = false;
      $('fb-done').focus();
