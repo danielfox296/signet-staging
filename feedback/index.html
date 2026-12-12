@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-N9dTTAuhRnTLQIct1FYXaWL0si9C395FK18tI4yvFYo=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-2n6tnY6mqZh1y5clMRGfcZZB6uoMRwnU/l/8VJIAUDI=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#121212">
   <title>Event feedback | Signet Artists</title>
@@ -72,6 +72,7 @@ body:has(.fx) { background: #121212; }
 .fx-q { margin: 0; padding: 0; font-family: var(--display, inherit); font-weight: 650; font-size: clamp(1.5rem, 5vw, 2.05rem); line-height: 1.18; color: var(--fx-ink); text-wrap: balance; }
 .fx-p { margin: 1.1rem 0 0; font-size: 1.075rem; line-height: 1.6; color: var(--fx-soft); }
 .fx-hint { margin: 0.75rem 0 0; font-size: 0.98rem; line-height: 1.55; color: var(--fx-faint); }
+.fx-hint--under { margin: 0.5rem 0 0; font-size: 0.9rem; }
 .fx-where { margin: 1rem 0 0; font-size: 1rem; color: var(--fx-faint); }
 .fx fieldset { border: 0; margin: 0; padding: 0; min-width: 0; }
 .fx legend { padding: 0; }
@@ -247,6 +248,7 @@ body:has(.fx) { background: #121212; }
    <section class="fx-step" data-step hidden>
     <h2 class="fx-q">A little about you</h2>
     <div class="fx-field"><label class="fx-label" for="c-name">Your name</label><input class="fx-input" id="c-name" name="Name" type="text" autocomplete="name" enterkeyhint="next"></div>
+    <div class="fx-field"><label class="fx-label" for="c-email">Your email</label><input class="fx-input" id="c-email" name="Email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" enterkeyhint="next" required aria-describedby="c-email-h c-email-need"><p class="fx-hint fx-hint--under" id="c-email-h">Only so we can write back. No lists, ever.</p><p class="fx-need" id="c-email-need" hidden>Please add an email we can reply to.</p></div>
     <div class="fx-field"><label class="fx-label" for="c-company">Company or organization</label><input class="fx-input" id="c-company" name="Company" type="text" autocomplete="organization" enterkeyhint="next"></div>
     <fieldset>
      <legend class="fx-sub">How were you part of the event?</legend>
@@ -297,6 +299,7 @@ body:has(.fx) { background: #121212; }
    <section class="fx-step" data-step hidden>
     <h2 class="fx-q">First, who&rsquo;s answering?</h2>
     <div class="fx-field"><label class="fx-label" for="a-name">Your name</label><input class="fx-input" id="a-name" name="Name" type="text" autocomplete="name" enterkeyhint="next" required aria-describedby="a-name-need"><p class="fx-need" id="a-name-need" hidden>Please add your name so we know who this is from.</p></div>
+    <div class="fx-field"><label class="fx-label" for="a-email">Your email</label><input class="fx-input" id="a-email" name="Email" type="email" inputmode="email" autocomplete="email" autocapitalize="off" spellcheck="false" enterkeyhint="next" required aria-describedby="a-email-h a-email-need"><p class="fx-hint fx-hint--under" id="a-email-h">So I can write back about anything you raise.</p><p class="fx-need" id="a-email-need" hidden>Please add an email I can reply to.</p></div>
     <div class="fx-field"><label class="fx-label" for="a-part">What you played</label><input class="fx-input" id="a-part" name="Part" type="text" enterkeyhint="next"></div>
    </section>
    <section class="fx-step" data-step data-auto hidden>
@@ -555,13 +558,16 @@ body:has(.fx) { background: #121212; }
   });
   function forward() {
    var s = steps[at];
-   var need = s.querySelector('[required]');
-   if (need && !need.value.trim()) {
-    need.setAttribute('aria-invalid', 'true');
-    var msg = s.querySelector('.fx-need'); if (msg) msg.hidden = false;
-    need.focus();
-    return;
-   }
+   var bad = null;
+   Array.prototype.forEach.call(s.querySelectorAll('[required]'), function (f) {
+    f.value = f.value.trim();
+    var ok = f.value && (!f.checkValidity || f.checkValidity());
+    var msg = document.getElementById(f.id + '-need');
+    if (msg) msg.hidden = !!ok;
+    if (ok) f.removeAttribute('aria-invalid');
+    else { f.setAttribute('aria-invalid', 'true'); if (!bad) bad = f; }
+   });
+   if (bad) { bad.focus(); return; }
    if (s.hasAttribute('data-last')) send(); else move(1);
   }
 
@@ -580,9 +586,10 @@ body:has(.fx) { background: #121212; }
    forward();
   });
   form.addEventListener('input', function (e) {
-   if (e.target.getAttribute('aria-invalid') && e.target.value.trim()) {
-    e.target.removeAttribute('aria-invalid');
-    var msg = steps[at].querySelector('.fx-need'); if (msg) msg.hidden = true;
+   var f = e.target;
+   if (f.getAttribute('aria-invalid') && f.value.trim() && (!f.checkValidity || f.checkValidity())) {
+    f.removeAttribute('aria-invalid');
+    var msg = document.getElementById(f.id + '-need'); if (msg) msg.hidden = true;
    }
    label(); save();
   });
