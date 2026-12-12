@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-2n6tnY6mqZh1y5clMRGfcZZB6uoMRwnU/l/8VJIAUDI=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-NtlKmg455OVJp+Ua7IT2HrB+f1JQ9Vkn90tOefSb9Dc=' 'sha256-Ek52CU4jNftlEV/g/I/LWRZOEUlK4DaxVo0sXeDqDu0=' 'unsafe-hashes' 'sha256-dHIV4ii3jbQAYFLlPOJJ1sW7rg4lSvdD+uHStRx9Bas=' https://www.googletagmanager.com https://client.crisp.chat; style-src 'self' 'unsafe-inline' https://client.crisp.chat; img-src 'self' data: https://i.ytimg.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://image.crisp.chat https://storage.crisp.chat; font-src 'self' https://client.crisp.chat; media-src 'self' https://client.crisp.chat; connect-src 'self' https://script.google.com https://script.googleusercontent.com https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com https://client.crisp.chat https://storage.crisp.chat wss://client.relay.crisp.chat wss://stream.relay.crisp.chat; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="theme-color" content="#121212">
   <title>Event feedback | Signet Artists</title>
@@ -505,7 +505,7 @@ body:has(.fx) { background: #121212; }
   function label() {
    var s = steps[at];
    if (s.hasAttribute('data-last')) next.textContent = sending ? 'Sending' : 'Send';
-   else next.textContent = filled(s) ? 'Continue' : 'Skip';
+   else next.textContent = (filled(s) || s.querySelector('[required]')) ? 'Continue' : 'Skip';
   }
   function show(i, dir) {
    var old = steps[at];
