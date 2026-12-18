@@ -28,13 +28,13 @@
   <url><loc>https://signetartists.com/corporate/jazz-band/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/corporate/party-band/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/corporate/retreats/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/corporate/retreats/aspen/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/corporate/retreats/beaver-creek/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://signetartists.com/corporate/retreats/aspen/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://signetartists.com/corporate/retreats/beaver-creek/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://signetartists.com/corporate/retreats/boulder/</loc><lastmod>2026-11-19</lastmod></url>
-  <url><loc>https://signetartists.com/corporate/retreats/breckenridge/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/corporate/retreats/vail/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://signetartists.com/corporate/retreats/breckenridge/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://signetartists.com/corporate/retreats/vail/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://signetartists.com/daytime/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/daytime/brunch/</loc><lastmod>2026-11-23</lastmod></url>
+  <url><loc>https://signetartists.com/daytime/brunch/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://signetartists.com/daytime/community-programs/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/daytime/funerals-and-memorials/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/daytime/funerals-and-memorials/pianist/</loc><lastmod>2026-11-14</lastmod></url>
@@ -73,7 +73,7 @@
   <url><loc>https://signetartists.com/for-artists/network/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/guides/live-music-cost-colorado/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/guides/live-music-cost-denver-2027/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://signetartists.com/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://signetartists.com/jam/</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://signetartists.com/live-music-program/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/music/</loc><lastmod>2026-11-29</lastmod></url>
@@ -125,10 +125,11 @@
   <url><loc>https://signetartists.com/venues/omni-interlocken/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/venues/st-julien-boulder/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/venues/westin-westminster/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/weddings/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/weddings/aspen/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://signetartists.com/weddings/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://signetartists.com/weddings/aspen/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://signetartists.com/weddings/beaver-creek/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://signetartists.com/weddings/boulder/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/weddings/breckenridge/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://signetartists.com/weddings/breckenridge/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://signetartists.com/weddings/ceremony/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/weddings/ceremony/denver/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/weddings/cocktail-hour/</loc><lastmod>2026-12-14</lastmod></url>
@@ -137,8 +138,10 @@
   <url><loc>https://signetartists.com/weddings/colorado-springs/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/weddings/fort-collins/</loc><lastmod>2026-12-14</lastmod></url>
   <url><loc>https://signetartists.com/weddings/jazz-band/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/weddings/telluride/</loc><lastmod>2026-12-14</lastmod></url>
-  <url><loc>https://signetartists.com/weddings/vail/</loc><lastmod>2026-12-14</lastmod></url>
+  <url><loc>https://signetartists.com/weddings/mountain-weekend/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://signetartists.com/weddings/rehearsal-dinner/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://signetartists.com/weddings/telluride/</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://signetartists.com/weddings/vail/</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://signetartists.com/video/tejas-singh-life-crime/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://signetartists.com/video/tejas-singh-live-acoustic-singer-guitarist-private-parties-weddings/</loc><lastmod>2026-11-19</lastmod></url>
   <url><loc>https://signetartists.com/video/acoustic-singer-songwriter-wedding-cocktail-hour-tejas-singh-thirty-days/</loc><lastmod>2026-11-19</lastmod></url>
