@@ -76,8 +76,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/corporate/client-dinners/": {
-  "hash": "ecca490e34cf25727c22de92bd0a4292f4aad40e",
-  "date": "2026-11-19"
+  "hash": "53685b6b8a770a8ed02d147b727d0c5389d155ce",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/corporate/client-dinners/pianist/": {
   "hash": "967b11c8fca2a55f2a160b7877d087dfe590dd34",
@@ -128,8 +128,8 @@
   "date": "2026-11-19"
  },
  "https://signetartists.com/corporate/retreats/breckenridge/": {
-  "hash": "1362954d71bcbb5c2081d265f0ce053b474919ab",
-  "date": "2026-12-23"
+  "hash": "3b131315f46de72c2d936fa35b509e40158d94fb",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/corporate/retreats/vail/": {
   "hash": "cb0279a2d72ea6cfbc076f446aa85371faf75dbf",
@@ -148,16 +148,16 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/daytime/funerals-and-memorials/": {
-  "hash": "f6fb49c7ae8f181587cde2c0c165a0c7dced5f95",
-  "date": "2026-12-24"
+  "hash": "5e36c94eac76543679efe63e7cab8f5e883ff10b",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/daytime/funerals-and-memorials/pianist/": {
   "hash": "32eaabb118924ffecc076dfc4a0330925df7379f",
   "date": "2026-11-14"
  },
  "https://signetartists.com/daytime/senior-living/": {
-  "hash": "7775263c0123eba21987d52bbb38603d4c7771db",
-  "date": "2026-12-24"
+  "hash": "2baa50a18f339b57811930fbb1c0be4a77ab4602",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/daytime/sound-bath/": {
   "hash": "e76259be2016982009fabe0d184cb19c4736f2a8",
@@ -235,6 +235,10 @@
   "hash": "78f7ca428a190bc17805c989d56f2038652f306f",
   "date": "2026-12-14"
  },
+ "https://signetartists.com/ensembles/solo-violinist/": {
+  "hash": "17a523d373a21b2a5983c6f8c60a16759744843d",
+  "date": "2026-12-27"
+ },
  "https://signetartists.com/ensembles/soul-band/": {
   "hash": "5d94637d74ed2ad0100de17be642f87f12dd174f",
   "date": "2026-12-14"
@@ -244,8 +248,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/ensembles/string-quartet/": {
-  "hash": "7ffc2238804e81ae9b10dbc8908861ca29f285dc",
-  "date": "2026-12-14"
+  "hash": "caf42067f117c448ad1df56ecaff555736b67752",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/ensembles/yacht-rock/": {
   "hash": "319c21da7fb7b5e2819d2b962197ac76fb4cf75b",
@@ -308,8 +312,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/music/": {
-  "hash": "6347fa9ba173dafeeeced42ca45b9198ae7264f2",
-  "date": "2026-12-23"
+  "hash": "bdd70c27fb66f48461f86901eeab5b89e8f10fb6",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/planners/": {
   "hash": "afce9f04494af8206ca76e76d70ca0541864b804",
@@ -432,8 +436,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/private-parties/proposals/": {
-  "hash": "027132345b105eaf6935bcd4e289684d0b906d61",
-  "date": "2026-12-14"
+  "hash": "6f3d43a70bfd8418370bbcc0f8ba3a868e986e30",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/private-parties/retirement-party/": {
   "hash": "e885a61a15881195327e9695b432fcd171610fb4",
@@ -508,8 +512,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/weddings/": {
-  "hash": "da0b999bf1541538283cec28cbe95d542413fa64",
-  "date": "2026-12-23"
+  "hash": "942a2564df5a457dce5a8ba06b653c65b557678e",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/aspen/": {
   "hash": "ffe0ce6ac00586e9f0bc18501d144a64d7a478e1",
@@ -528,12 +532,12 @@
   "date": "2026-12-18"
  },
  "https://signetartists.com/weddings/ceremony/": {
-  "hash": "75f1efba734b7b0f08a893b932ae48bed21578a7",
-  "date": "2026-12-14"
+  "hash": "6b01e7f2c10ee593c48149baf993289543828bd8",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/ceremony/denver/": {
-  "hash": "8d0f7e723a7ebeea74859261187fc7fad544ed60",
-  "date": "2026-12-14"
+  "hash": "8ad62e00521702fc91eadbcce352132d211fbfdf",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/cocktail-hour/": {
   "hash": "d919147e94f5993ad75961dac753b8945c59ff35",
@@ -788,7 +792,7 @@
   "date": "2026-11-07"
  },
  "https://signetartists.com/sitemap/": {
-  "hash": "2249e5d4e19650da5642a2ac57b8159ab99b1095",
+  "hash": "f8629477e41c80e5a02c8235315032742fd17123",
   "date": "2026-11-10"
  },
  "https://signetartists.com/blog/scott-fowler-joins-signet-artists/": {
@@ -896,8 +900,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/why-do-people-play-music-at-funerals/": {
-  "hash": "462911209c7d105a179e8cab66ffa859a953f60a",
-  "date": "2026-12-14"
+  "hash": "10e827807615429688263d0480ea2044dfb79466",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/why-do-dementia-patients-remember-music/": {
   "hash": "bf572474131ef359be546ad66540e003a18e6a74",
@@ -960,8 +964,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/what-is-a-string-quartet/": {
-  "hash": "2673679cdcd9a44120fece21efd1dd288e9fd9c8",
-  "date": "2026-12-14"
+  "hash": "4f82e7e351c9fb67e585dc7ae7bddd6956892f95",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/jazz-band-instruments/": {
   "hash": "c90d8440ca44f674baf5b6f48dfc4e8f4ff3a12c",
