@@ -104,12 +104,12 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/corporate/jazz-band/": {
-  "hash": "356213cba577a31f2d4dce100b3412a4a38d0931",
-  "date": "2026-12-24"
+  "hash": "480fced4cba81d1e89c10983e5c4e9fc11fdbf41",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/corporate/party-band/": {
-  "hash": "5a38a29c5c3a50534959538b8de36361d4996ed4",
-  "date": "2026-12-14"
+  "hash": "d206000715b8f741edb66f0f3ac536ab0d8a2d47",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/corporate/retreats/": {
   "hash": "4001e0d984e2c2e95793d5e6b8fae46e2709262f",
@@ -136,8 +136,8 @@
   "date": "2026-12-23"
  },
  "https://signetartists.com/daytime/": {
-  "hash": "519408e4f77fd98a2ac3a4aaa4c28c07fe3e25df",
-  "date": "2026-12-14"
+  "hash": "5075e46f417ca21369a4f2fb64d26911cabbec68",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/daytime/brunch/": {
   "hash": "560870f8550e28884f83155ccd35da03945ca1ad",
@@ -192,8 +192,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/ensembles/dj/": {
-  "hash": "1e000edd3db3f8d7d94870ebacbb0c7003ad63a9",
-  "date": "2026-12-14"
+  "hash": "00a3bb51fb58868a4e9b346071968307b7efe3cf",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/ensembles/dj-soloist/": {
   "hash": "c3c16b0f9c798a987398e0d1ad315943ee8e0d1e",
@@ -204,8 +204,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/ensembles/funk-band/": {
-  "hash": "3c6e7c3bc8408181c1c351437869104db3270072",
-  "date": "2026-12-14"
+  "hash": "c567409dc13671e7d987775c1d14a44bed69b1dc",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/ensembles/jazz-duo-trio/": {
   "hash": "135dbe4be8775a7acf0480c3b05b0d6a38204f48",
@@ -232,8 +232,8 @@
   "date": "2026-12-24"
  },
  "https://signetartists.com/ensembles/solo-piano/": {
-  "hash": "78f7ca428a190bc17805c989d56f2038652f306f",
-  "date": "2026-12-14"
+  "hash": "b5f62d4c79df320294bf875aad49f01bc15e44be",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/ensembles/solo-violinist/": {
   "hash": "17a523d373a21b2a5983c6f8c60a16759744843d",
@@ -252,8 +252,8 @@
   "date": "2026-12-27"
  },
  "https://signetartists.com/ensembles/yacht-rock/": {
-  "hash": "319c21da7fb7b5e2819d2b962197ac76fb4cf75b",
-  "date": "2026-12-14"
+  "hash": "edf41801003ed454107e8a6391bcb2f8a50746c8",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/event-photo-video/": {
   "hash": "675b295d1762dcf0a4e0bf508ee6f20d3604ef31",
@@ -292,8 +292,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/guides/live-music-cost-colorado/": {
-  "hash": "5501e0cd824763fef7d78991af9b7b33ed70db87",
-  "date": "2026-12-23"
+  "hash": "d4e3f98be669f687fa6161ed452062339a2a4c49",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/guides/live-music-cost-denver-2027/": {
   "hash": "e04185307ecdf8877d9e8a71b69e727571a40742",
@@ -312,7 +312,7 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/music/": {
-  "hash": "bdd70c27fb66f48461f86901eeab5b89e8f10fb6",
+  "hash": "c58df24b3a89c5158d67ceef69a60a64d94837e6",
   "date": "2026-12-27"
  },
  "https://signetartists.com/planners/": {
@@ -392,8 +392,8 @@
   "date": "2026-11-18"
  },
  "https://signetartists.com/private-parties/": {
-  "hash": "3171a9b5a95c5cad2d160fba6fc333166870798e",
-  "date": "2026-12-14"
+  "hash": "b8bf2f64a2d9196add9f79cf7130c93bd67e5a9d",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/private-parties/anniversary-party/": {
   "hash": "5309e99d4202af77557de8ec7dee8464e2c246c4",
@@ -456,63 +456,63 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/venues/brown-palace/": {
-  "hash": "d233bdd5c9f8b892b99c5d703e3d479c9da1911b",
-  "date": "2026-12-14"
+  "hash": "5a23242116645877fa0670b75fb01e4a7b327a09",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/venues/cheyenne-mountain-resort/": {
   "hash": "8be8110c9a8be1e3b528e90a00a2e58d0069a36f",
   "date": "2026-12-14"
  },
  "https://signetartists.com/venues/crawford-hotel/": {
-  "hash": "5cfa75bd855570cfb02b10ff82037b5cf09e1bdb",
-  "date": "2026-12-14"
+  "hash": "22d854bc325d8d0c1ca8dfdb98564fcf2f8868e3",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/venues/four-seasons-denver/": {
-  "hash": "2bbc7d134f77e71f972eeeca3a9064d6048362d4",
-  "date": "2026-12-14"
+  "hash": "5153cdfb23e3f12ca047ad571f49976e1abf20ad",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/venues/garden-of-the-gods-resort/": {
   "hash": "32d64e607d80ce2d36ad9bc1be57e2ad309f75c7",
   "date": "2026-12-14"
  },
  "https://signetartists.com/venues/gaylord-rockies/": {
-  "hash": "b5b690b089f98822461ea9024f041f657453b79c",
-  "date": "2026-12-26"
+  "hash": "668cb525ad933c5b9b1b681f325e00d2e063e003",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/venues/grand-hyatt-denver/": {
-  "hash": "ea1e3917ba58e5664545b6105662710117570e0c",
-  "date": "2026-12-14"
+  "hash": "3d6630af79efe7defd7c442b234a458bf76ec699",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/venues/hilton-denver-city-center/": {
-  "hash": "d9857d1abf2a533ac623241d39a99a5cb27df1f5",
-  "date": "2026-12-14"
+  "hash": "d2c1afb5a001abb6dea7fa04267bc43b56b38ab8",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/venues/hotel-boulderado/": {
   "hash": "c4e305389334dc4852be24def52ef367f436a662",
   "date": "2026-12-14"
  },
  "https://signetartists.com/venues/hyatt-centric-downtown-denver/": {
-  "hash": "ae2e165496bc676ac0de0abbd6892a6330fcd5c6",
-  "date": "2026-12-26"
+  "hash": "bdabab1642e3596d53b5369a5e2f4f2f7687fd48",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/venues/hyatt-regency-denver/": {
-  "hash": "52a788727ecd9e9be436bfe34084c4ba2cae02cf",
-  "date": "2026-12-26"
+  "hash": "d5c01cc514d8b2bef498efafdf6d3a2266388cfa",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/venues/omni-interlocken/": {
-  "hash": "b5629dcbb89f065fbcdd9f801c2cad7f1d239019",
-  "date": "2026-12-14"
+  "hash": "052c59dc62d7287cdf87f25bcbb04cd9a86eb50e",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/venues/st-julien-boulder/": {
   "hash": "04e3d106e462c57f0bb7d8e69d2f61b91a54ced2",
   "date": "2026-12-14"
  },
  "https://signetartists.com/venues/westin-westminster/": {
-  "hash": "b289e8370543f34f23d6c9c6768da8f90d1962b7",
-  "date": "2026-12-14"
+  "hash": "98f3a680ce28e4c7c41678bb197e6087807eb409",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/": {
-  "hash": "942a2564df5a457dce5a8ba06b653c65b557678e",
+  "hash": "3194c058c852f6bdcb5104712f5e929c8b201825",
   "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/aspen/": {
@@ -532,20 +532,20 @@
   "date": "2026-12-18"
  },
  "https://signetartists.com/weddings/ceremony/": {
-  "hash": "6b01e7f2c10ee593c48149baf993289543828bd8",
+  "hash": "c5497df05b1ef0d34fbf5bb4eb891f13d1f7560b",
   "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/ceremony/denver/": {
-  "hash": "8ad62e00521702fc91eadbcce352132d211fbfdf",
+  "hash": "428d22b1ee30887d9958375f27ca7cdaf9c9eb12",
   "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/cocktail-hour/": {
-  "hash": "d919147e94f5993ad75961dac753b8945c59ff35",
-  "date": "2026-12-14"
+  "hash": "7c8dffe0db951cc886784038ed7a9d458d09cf60",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/cocktail-hour/denver/": {
-  "hash": "fb2ca054fea4719cb0c470f11b90058e2979394a",
-  "date": "2026-11-19"
+  "hash": "d8702eea2afdf0f660327a9e9715a941bfa00362",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/cocktail-hour/golden/": {
   "hash": "90dd711ca1081488129d22c98db81228a41874d6",
@@ -800,8 +800,8 @@
   "date": "2026-12-23"
  },
  "https://signetartists.com/blog/how-to-pay-a-band-through-your-company/": {
-  "hash": "e128aee7b933dd136f1d8c4d74702c8d20bc9b87",
-  "date": "2026-12-25"
+  "hash": "729b4e44fd313b705436761e49daffdf96622191",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/acoustic-or-electric-band/": {
   "hash": "8bf451e7fd83e3505b3698fd3bdad95dc322929c",
@@ -912,8 +912,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/sing-along-songs-for-seniors/": {
-  "hash": "02cef3b503ff3e24a8385f95db8452c348a1af55",
-  "date": "2026-12-14"
+  "hash": "0b60843081dfaead9210d028c5c99b4d1e6b6389",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/last-song-of-the-night-wedding/": {
   "hash": "b83e3b572d922b4f193d57164868e11e75818e86",
@@ -932,8 +932,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/live-music-for-memory-care-residents/": {
-  "hash": "8d6b27fa2ba963debdb1c8fd039411c13c75393a",
-  "date": "2026-12-14"
+  "hash": "49716e6fff108777015a7e47b42a8e35e5dc6dc2",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/is-live-music-better-than-recorded/": {
   "hash": "006581d15c34edadd01e9b174da970e7988d9f96",
@@ -968,16 +968,16 @@
   "date": "2026-12-27"
  },
  "https://signetartists.com/blog/jazz-band-instruments/": {
-  "hash": "c90d8440ca44f674baf5b6f48dfc4e8f4ff3a12c",
-  "date": "2026-12-14"
+  "hash": "27cdbf8dc07991566cb04a1a7e90cdc4ec3d735d",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/how-loud-should-background-music-be/": {
   "hash": "a37eb573ae1fce1252243e2f4dd6a8ce6ce35a4f",
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/what-is-a-jazz-trio/": {
-  "hash": "3910094bf8feb1b0ec132dacacc435373e06e604",
-  "date": "2026-12-14"
+  "hash": "a422d061d110adf786a8eeb124b1d061d0594e27",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/what-a-jazz-band-costs-denver/": {
   "hash": "1d7045b4eea0f5e386e90e82c0065701c686ffd7",
@@ -988,56 +988,56 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/january-office-party-ideas/": {
-  "hash": "3986f37d9f69b6692642f65e16c5e15263754f10",
-  "date": "2026-12-14"
+  "hash": "49dcc82012a83e7f7d061b9ebe4953a59ae53281",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/how-far-ahead-to-book-corporate-event-entertainment/": {
   "hash": "b15b42dbfeb2b7ffd862c261e93e8cee0aa694cc",
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/gala-entertainment-ideas/": {
-  "hash": "1a401aea3df75e9176af57c06634bdd4a08dc505",
-  "date": "2026-12-14"
+  "hash": "58bb33e4d93de9172589e351132c8e784e1c0e60",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/corporate-event-entertainment-ideas-denver/": {
-  "hash": "0f5fa0606604f644124c30d6a118e1658ec51316",
-  "date": "2026-12-25"
+  "hash": "d32478811380d6b818c6c46f669f2e0ec8cbeda0",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/company-picnic-entertainment-ideas-denver/": {
   "hash": "16cc5feed1f458cfa8059eb610385535462f9b5f",
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/company-offsite-ideas-colorado-remote-teams/": {
-  "hash": "2c1e0ccc3776f45560efe30cdcffc805c8f00a93",
-  "date": "2026-12-14"
+  "hash": "c8ea0cc0c261ef4d765dbba441ff4efd0f7bce19",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/how-far-ahead-to-book-wedding-musicians-colorado/": {
-  "hash": "8088f58f6f2a055d8951ca1cff10cff1fba281e6",
-  "date": "2026-12-19"
+  "hash": "5b4129203db4188b2d90361a942970c67c7008c2",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/corporate-retreat-evening-ideas-vail/": {
-  "hash": "47793bceb66c0daef2c56d181ce2090a24a53090",
-  "date": "2026-12-14"
+  "hash": "d1a5024f4dc4cd640fc660158f53bb25334cacb9",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/client-appreciation-event-ideas-denver/": {
   "hash": "9f5931f8f1d146581d6087f5ad58466cfc999bf5",
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/band-or-dj-denver/": {
-  "hash": "39e98decec082266d5d45d4f08aef6463827b44c",
-  "date": "2026-12-14"
+  "hash": "8b689026fafc44bdbd2be95697eaec5ebd70ef4d",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/office-holiday-party-ideas-denver/": {
-  "hash": "173a4bd637e2c63663f27dfdc945f8ed1b64d855",
-  "date": "2026-12-25"
+  "hash": "a9108483e5f103061d52efd67526a25a594fc560",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/how-to-read-a-band-quote/": {
   "hash": "7473a267e56d265f456b32620025e964db0e8181",
   "date": "2026-12-19"
  },
  "https://signetartists.com/blog/corporate-holiday-party-venues-denver/": {
-  "hash": "8d69507c5c833fc3cfa410d27d5060bdf8e106f6",
-  "date": "2026-12-14"
+  "hash": "ac40be0b5705dc09261f6cf8bc95fb077a85c289",
+  "date": "2026-12-27"
  },
  "https://signetartists.com/blog/outdoor-reception/": {
   "hash": "f227db2c842ce8dbc7b2f043075a23987fa697fd",
@@ -1052,7 +1052,7 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/playing-around-a-program/": {
-  "hash": "412e2e54907a518604a9b02fb666082cec6e4d42",
-  "date": "2026-12-14"
+  "hash": "32e1461c88b4fca42e9e06d8945b5abe1e128bfa",
+  "date": "2026-12-27"
  }
 }
