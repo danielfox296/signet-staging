@@ -68,7 +68,7 @@
   "date": "2026-12-08"
  },
  "https://signetartists.com/corporate/": {
-  "hash": "c54533ed432733b4ba73300d0bac74170ea9d8dd",
+  "hash": "a34623c8793f46e7df42d3d9195d92fdcf13bbdc",
   "date": "2026-12-14"
  },
  "https://signetartists.com/corporate/after-party/": {
@@ -84,8 +84,8 @@
   "date": "2026-11-19"
  },
  "https://signetartists.com/corporate/conference-reception/": {
-  "hash": "f05b529b58b24bd29605297611c6d10a04ddf555",
-  "date": "2026-12-26"
+  "hash": "d8d643891bf39bb44fc29bc7d8b3fd4b97a210cc",
+  "date": "2026-12-30"
  },
  "https://signetartists.com/corporate/galas-and-awards/": {
   "hash": "2f9608964159f7b6afc2afa280160ba08b3db7fb",
@@ -200,8 +200,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/ensembles/flamenco-trio/": {
-  "hash": "52c22fb2d784a2e3cf3e84b99a73574d65ff08dc",
-  "date": "2026-12-14"
+  "hash": "877fc7296b2aa3bba903e1ba2118d3fdd4d987f3",
+  "date": "2026-12-30"
  },
  "https://signetartists.com/ensembles/funk-band/": {
   "hash": "c567409dc13671e7d987775c1d14a44bed69b1dc",
@@ -340,48 +340,52 @@
   "date": "2026-11-07"
  },
  "https://signetartists.com/preferred-vendors/": {
-  "hash": "a82cd6351cf8adfba24d3b8d1f139251193fb428",
-  "date": "2026-12-21"
+  "hash": "31560b2e85995b7312238e7f2a59d60cc0ea1cbd",
+  "date": "2026-12-28"
  },
  "https://signetartists.com/preferred-vendors/divine-beauty-artists/": {
-  "hash": "ca402d4c157f54e30c9c8824f4f58bf400cfe042",
+  "hash": "e51c3bdc70c1a36f490a580ef3b2955263b50bc5",
   "date": "2026-12-14"
  },
  "https://signetartists.com/preferred-vendors/flick-of-the-whisk/": {
-  "hash": "bc0d03d4b068f74fc9757c8fc9f66a43ed28a677",
-  "date": "2026-12-14"
+  "hash": "f66e9fb04cc9f71821a9d2ec6cdfa3abe9688065",
+  "date": "2026-12-28"
  },
  "https://signetartists.com/preferred-vendors/grace-martin/": {
-  "hash": "d22bd9e4ba46f58eeb36d469afb2942600c0e5d5",
-  "date": "2026-12-14"
+  "hash": "d985ffefd8217a43584530881acb2093a22f9968",
+  "date": "2026-12-28"
  },
  "https://signetartists.com/preferred-vendors/join/": {
-  "hash": "6fb70fd6eca46bbee3dfa49f6d716c02f6e49e6a",
+  "hash": "54420f95c6f7f39338e1ed13cf69722ae6bb4a91",
   "date": "2026-11-19"
  },
  "https://signetartists.com/preferred-vendors/makeup-by-sameera/": {
-  "hash": "b13a48e8cfcbb3d522fc913fe60e5b5ab02c4a22",
-  "date": "2026-12-14"
+  "hash": "1b5320906de94f3248be35e287a6c2bce53cf80a",
+  "date": "2026-12-28"
  },
  "https://signetartists.com/preferred-vendors/michelle-cohn-levy/": {
-  "hash": "a04c73d14074a9de275c548fc06a6650779951aa",
+  "hash": "ba06756157d0017028a2f95075a3a2166f2de1df",
   "date": "2026-12-14"
  },
  "https://signetartists.com/preferred-vendors/mxbloom-films/": {
-  "hash": "00214084088601e92d12b948eba1be78fefe8047",
-  "date": "2026-12-14"
+  "hash": "1dfcf13d520736b04b577e1d21654f47c98f54a7",
+  "date": "2026-12-28"
+ },
+ "https://signetartists.com/preferred-vendors/point-break-cocktails/": {
+  "hash": "1322f257bb4621b9362de46124bb5c7b67fd67a0",
+  "date": "2026-12-29"
  },
  "https://signetartists.com/preferred-vendors/prairie-hill-flower-co/": {
-  "hash": "79a5832f01f0b8f6444a91478cf9c27009787d09",
-  "date": "2026-12-14"
+  "hash": "f7316b88b672af27c92875e1a704a91ec558db38",
+  "date": "2026-12-28"
  },
  "https://signetartists.com/preferred-vendors/storytelling-duo/": {
-  "hash": "b83d437b88a4eb27db2d6ab348749e1c082b3a3d",
-  "date": "2026-12-21"
+  "hash": "afe8e06058a4dd9396c78b570ec4bb61b9e4aa6e",
+  "date": "2026-12-28"
  },
  "https://signetartists.com/preferred-vendors/woody-creek-distillers/": {
-  "hash": "b9e4b5b1a8db04dd1e8fad9e8efa78678bcfda5b",
-  "date": "2026-12-14"
+  "hash": "70dcb7e860e24d8d531c7272bbf7cbea533fb69e",
+  "date": "2026-12-28"
  },
  "https://signetartists.com/pricing/": {
   "hash": "d58f206f9380c5308c371bb967db53ca8ee32b88",
@@ -393,58 +397,58 @@
  },
  "https://signetartists.com/private-parties/": {
   "hash": "61e5e3b0cc5f4e5782474663461f35e47a00a454",
-  "date": "2026-12-28"
+  "date": "2026-12-30"
  },
  "https://signetartists.com/private-parties/anniversary-party/": {
-  "hash": "7f70083f6c49242b89c6670864c1b5a4101d8aa5",
+  "hash": "8a9213fcb6cf39ea42a7083b0c00fd83083c63fe",
   "date": "2026-12-28"
  },
  "https://signetartists.com/private-parties/backyard-party/": {
-  "hash": "6fea02b0280ac740daccc81d6d348c8207d69220",
+  "hash": "328ddcac3ebfe267487764bcab1c4dc921424250",
   "date": "2026-12-28"
  },
  "https://signetartists.com/private-parties/birthday-party/": {
-  "hash": "fb7cf3a8f9556c912fff2f57b10ad315d95a99b1",
+  "hash": "ec8694a9757bfb1fb136b27e9a04349a578aa100",
   "date": "2026-12-28"
  },
  "https://signetartists.com/private-parties/boulder/": {
-  "hash": "5461d546b8c26ad188b923ae88a80176aa857926",
+  "hash": "264dd863f141de46c3d5797b22c2f9c4b96601e1",
   "date": "2026-12-14"
  },
  "https://signetartists.com/private-parties/colorado-springs/": {
-  "hash": "36671561e7d6f5a4a624c8c374017310d283867a",
+  "hash": "7d097ab02cffc55f383b3bb48ceada4fa1d99a1e",
   "date": "2026-12-14"
  },
  "https://signetartists.com/private-parties/denver/": {
-  "hash": "a565ae71b8c2a6fb06eef095699dcd8a1aeca181",
+  "hash": "81573a6d375d0e7a14e913bb8de4d4918249a352",
   "date": "2026-12-14"
  },
  "https://signetartists.com/private-parties/engagement-party/": {
-  "hash": "f1044bb963bd8a4c7ddccf4515c741f12bc8e128",
+  "hash": "f4a989bcfd8941533626e4cae789f223a3ee295f",
   "date": "2026-12-14"
  },
  "https://signetartists.com/private-parties/graduation-party/": {
-  "hash": "c55ea4cebeb4f672157aebd48570d8d09cefc5c0",
-  "date": "2026-12-28"
+  "hash": "7e69b88b4ed14b0dd3e76fac0528043170ee24ca",
+  "date": "2026-12-30"
  },
  "https://signetartists.com/private-parties/halloween-party/": {
-  "hash": "c87b920aaa02cc0a0c9cc0fe9b042488f4903c65",
+  "hash": "2e9ccd3b7e2eb38fed58506c7027946740125825",
   "date": "2026-12-28"
  },
  "https://signetartists.com/private-parties/holiday-party/": {
-  "hash": "194ae55071dba14d4f5df42dac0543699f424a56",
-  "date": "2026-12-14"
+  "hash": "45097bbeff8cf96d04a618ed844c796c2dfb0c4f",
+  "date": "2026-12-30"
  },
  "https://signetartists.com/private-parties/proposals/": {
-  "hash": "bffb1d43aee20bda070e625c5bee5da655663037",
+  "hash": "94ec7b707f4ff6236056889084b6fba6ef049ebf",
   "date": "2026-12-27"
  },
  "https://signetartists.com/private-parties/retirement-party/": {
-  "hash": "2d5d3dc23de40d5b0d392e0f97ccb3587ecc973b",
+  "hash": "5b8e0dc89023bc6fb50e893b47c2716ad7dc2b3d",
   "date": "2026-12-28"
  },
  "https://signetartists.com/private-parties/showers/": {
-  "hash": "b32dceabc2843379fc5f9c3840573fe4a146e478",
+  "hash": "d86ee9d81b87c9ffdf21ca6fe341d44da5a65313",
   "date": "2026-12-24"
  },
  "https://signetartists.com/venues/": {
@@ -452,63 +456,63 @@
   "date": "2026-12-26"
  },
  "https://signetartists.com/venues/broadmoor/": {
-  "hash": "f0cdeb9b50c31e59636d85877799565821ec06c2",
+  "hash": "6e1f5eaadf62beb67b509e60420c3619db41e4ad",
   "date": "2026-12-14"
  },
  "https://signetartists.com/venues/brown-palace/": {
-  "hash": "03e5f0f31cc3a601d6b7d107643fda8833176f85",
+  "hash": "cb9a057691f9f4c7c13caa8605c03c7e8aef03ab",
   "date": "2026-12-28"
  },
  "https://signetartists.com/venues/cheyenne-mountain-resort/": {
-  "hash": "ee7f491c19dfbce7c37791395c5140ac377251b6",
+  "hash": "c9f444a266393508b573c18972df587d6c784eb9",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/crawford-hotel/": {
-  "hash": "22d854bc325d8d0c1ca8dfdb98564fcf2f8868e3",
+  "hash": "366419345e0f8372913c86456afe328002e793e0",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/four-seasons-denver/": {
-  "hash": "c6c134056f99f543921151b044f6e01b0f7e89d2",
+  "hash": "6c204b6bad24655e5d1fa0efca89f2cb752a4f54",
   "date": "2026-12-28"
  },
  "https://signetartists.com/venues/garden-of-the-gods-resort/": {
-  "hash": "9b519267be707d4c265fb51e5f5f2c5356642f41",
+  "hash": "3df30ea837087cd82dfa3e68261690e4c2367ec8",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/gaylord-rockies/": {
-  "hash": "668cb525ad933c5b9b1b681f325e00d2e063e003",
+  "hash": "f033bc2f01a9ae00b52dce44900ae6635b4333ad",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/grand-hyatt-denver/": {
-  "hash": "3d6630af79efe7defd7c442b234a458bf76ec699",
+  "hash": "6625e84163b0e3a6778b89ad4e2404d702814457",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/hilton-denver-city-center/": {
-  "hash": "d2c1afb5a001abb6dea7fa04267bc43b56b38ab8",
+  "hash": "f17dcd37d60de81a533a1cdaaa4d546f2dd729ae",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/hotel-boulderado/": {
-  "hash": "c4e305389334dc4852be24def52ef367f436a662",
+  "hash": "ec3660af236c1f1a805e1299be1d95f48050ea5f",
   "date": "2026-12-14"
  },
  "https://signetartists.com/venues/hyatt-centric-downtown-denver/": {
-  "hash": "bdabab1642e3596d53b5369a5e2f4f2f7687fd48",
+  "hash": "9976397492a203171840512e248239507fca7255",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/hyatt-regency-denver/": {
-  "hash": "4ee7857239850f4964ae010352cc5f8187b5b208",
+  "hash": "f250d7b2b46f236efa6c8fdf96da0dc90ae2dca6",
   "date": "2026-12-28"
  },
  "https://signetartists.com/venues/omni-interlocken/": {
-  "hash": "4b60bdf8402c40e55ac83dd9bd30452769ac969f",
+  "hash": "ffd6a64fc295eb979c05a8b9fbb72b2afa4e88db",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/st-julien-boulder/": {
-  "hash": "417f824ce3bf4fac527f7d812863df3310643d28",
+  "hash": "f7725a141a9df453e1a14ec6e797e299c36c9a1c",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/westin-westminster/": {
-  "hash": "98f3a680ce28e4c7c41678bb197e6087807eb409",
+  "hash": "105cc33d259333149c8c377ed1d4d76ba0b45193",
   "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/": {
@@ -516,11 +520,11 @@
   "date": "2026-12-28"
  },
  "https://signetartists.com/weddings/aspen/": {
-  "hash": "c7f008ea4768f03fcbca6f06522bd1a13620c9d2",
+  "hash": "da5c80a54c97bac91baf64b08aa605af69a654e5",
   "date": "2026-12-18"
  },
  "https://signetartists.com/weddings/beaver-creek/": {
-  "hash": "9220fb09f80c7ea8adeac6d77ace41092a38c253",
+  "hash": "e83dccf2738a7d11e939d2927847f7b99d90cf25",
   "date": "2026-12-18"
  },
  "https://signetartists.com/weddings/boulder/": {
@@ -596,12 +600,12 @@
   "date": "2026-12-28"
  },
  "https://signetartists.com/video/live-band-holiday-party-tejas-singh-quartet/": {
-  "hash": "185fd22520480a1c46e69944de3aad039e4e8203",
-  "date": "2026-11-19"
+  "hash": "91b14df28f0d969bd55c89544544a45b1eaea243",
+  "date": "2026-12-30"
  },
  "https://signetartists.com/video/singer-guitarist-private-party-tejas-singh-live-looping-no-woman-no-cry/": {
-  "hash": "2147988ebed3851eb5573a781028fa159a2de035",
-  "date": "2026-11-19"
+  "hash": "3ed5cc7d3a1bdcbcb5c393fba98da51e880075bd",
+  "date": "2026-12-30"
  },
  "https://signetartists.com/video/jazz-duo-cocktail-hour-autumn-leaves-guitar-upright-bass/": {
   "hash": "7113f3af8a22f5c5838970bc41ca96b6d39b54a2",
@@ -612,8 +616,8 @@
   "date": "2026-11-19"
  },
  "https://signetartists.com/video/dirty-flamenco-live-earlier-night/": {
-  "hash": "ed2fc0423b863324cdc65e522231202dcf5b2817",
-  "date": "2026-11-19"
+  "hash": "f61b5b7615d85ced7262817f199f7191d3b16777",
+  "date": "2026-12-30"
  },
  "https://signetartists.com/video/flamenco-guitar-cocktail-hour-tangos-dirty-flamenco/": {
   "hash": "bf0b69df055106c23a15a70d33829417913907f5",
@@ -644,12 +648,12 @@
   "date": "2026-11-19"
  },
  "https://signetartists.com/video/three-spanish-guitars-corporate-event-entre-dos-aguas/": {
-  "hash": "0c4f5522134c9999eae1cbba55c236cdf834be91",
-  "date": "2026-11-22"
+  "hash": "e801dcb8680cb3e63a6a2fe28f53ba1d48c23438",
+  "date": "2026-12-30"
  },
  "https://signetartists.com/video/dirty-flamenco-live/": {
-  "hash": "9d81590ddd10d09f01dfd3ecd2a88886cc7ee843",
-  "date": "2026-11-19"
+  "hash": "5cad56305ce66f2c976b8e62f815c9a4dd111f46",
+  "date": "2026-12-30"
  },
  "https://signetartists.com/video/tony-medina-as-duo-going-down-freddie-king-standard/": {
   "hash": "5ec5f979cf682a60a2e99247c50464593aba3dbb",
@@ -792,11 +796,11 @@
   "date": "2026-12-01"
  },
  "https://signetartists.com/video/": {
-  "hash": "0ac4a00d4cec24595ee78454b62dbc016dfeeaf9",
+  "hash": "a8e07cd1cc4a22064cb3a0572e2b6a7f04cfd465",
   "date": "2026-11-07"
  },
  "https://signetartists.com/sitemap/": {
-  "hash": "44b0ce36c36d76c0393167d6b4462b7759feffb4",
+  "hash": "076154568663535377fde6565efcb5bbdf55e383",
   "date": "2026-11-10"
  },
  "https://signetartists.com/blog/scott-fowler-joins-signet-artists/": {
@@ -1024,8 +1028,8 @@
   "date": "2026-12-27"
  },
  "https://signetartists.com/blog/client-appreciation-event-ideas-denver/": {
-  "hash": "9f5931f8f1d146581d6087f5ad58466cfc999bf5",
-  "date": "2026-12-14"
+  "hash": "b012ddaf8f39af3017c79e180b2e8880f54c7b12",
+  "date": "2026-12-28"
  },
  "https://signetartists.com/blog/band-or-dj-denver/": {
   "hash": "8b689026fafc44bdbd2be95697eaec5ebd70ef4d",
