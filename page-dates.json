@@ -236,8 +236,8 @@
   "date": "2026-12-27"
  },
  "https://signetartists.com/ensembles/solo-violinist/": {
-  "hash": "3f7fb3e0a0c968b54147f2263ad8ac5b29263eb3",
-  "date": "2026-12-27"
+  "hash": "2cd988a84a48006232b97d34bf6117bfdcb2bd97",
+  "date": "2026-12-31"
  },
  "https://signetartists.com/ensembles/soul-band/": {
   "hash": "5d94637d74ed2ad0100de17be642f87f12dd174f",
@@ -248,8 +248,8 @@
   "date": "2026-12-28"
  },
  "https://signetartists.com/ensembles/string-quartet/": {
-  "hash": "5f862278be8ddc8ba3ab0b63a0d313d3ba280c5b",
-  "date": "2026-12-28"
+  "hash": "baa44d2bca33f17a6184dc17a6267cb8e2892b2d",
+  "date": "2026-12-31"
  },
  "https://signetartists.com/ensembles/yacht-rock/": {
   "hash": "edf41801003ed454107e8a6391bcb2f8a50746c8",
@@ -296,7 +296,7 @@
   "date": "2026-12-27"
  },
  "https://signetartists.com/guides/live-music-cost-denver-2027/": {
-  "hash": "98d9996badc8c25ad6e9fa56619c1feeb0b27884",
+  "hash": "693001d04a70fa7567ae5a35c07eb668c98b0749",
   "date": "2026-12-31"
  },
  "https://signetartists.com/": {
@@ -456,12 +456,12 @@
   "date": "2026-12-26"
  },
  "https://signetartists.com/venues/broadmoor/": {
-  "hash": "6e1f5eaadf62beb67b509e60420c3619db41e4ad",
-  "date": "2026-12-14"
+  "hash": "00ca71c534df421b40185e108ae510165e6acb96",
+  "date": "2026-12-31"
  },
  "https://signetartists.com/venues/brown-palace/": {
-  "hash": "cb9a057691f9f4c7c13caa8605c03c7e8aef03ab",
-  "date": "2026-12-28"
+  "hash": "a1582a091669dd3b255e2b30a9ac8ecfdf2cd246",
+  "date": "2026-12-31"
  },
  "https://signetartists.com/venues/cheyenne-mountain-resort/": {
   "hash": "c9f444a266393508b573c18972df587d6c784eb9",
@@ -472,8 +472,8 @@
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/four-seasons-denver/": {
-  "hash": "6c204b6bad24655e5d1fa0efca89f2cb752a4f54",
-  "date": "2026-12-28"
+  "hash": "193c937abd8e5338efa25501c30b244a0e0781c9",
+  "date": "2026-12-31"
  },
  "https://signetartists.com/venues/garden-of-the-gods-resort/": {
   "hash": "3df30ea837087cd82dfa3e68261690e4c2367ec8",
@@ -484,16 +484,16 @@
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/grand-hyatt-denver/": {
-  "hash": "6625e84163b0e3a6778b89ad4e2404d702814457",
-  "date": "2026-12-27"
+  "hash": "b53796b27f98184b20b9328d6eb878f44d9a3aee",
+  "date": "2026-12-31"
  },
  "https://signetartists.com/venues/hilton-denver-city-center/": {
   "hash": "f17dcd37d60de81a533a1cdaaa4d546f2dd729ae",
   "date": "2026-12-27"
  },
  "https://signetartists.com/venues/hotel-boulderado/": {
-  "hash": "ec3660af236c1f1a805e1299be1d95f48050ea5f",
-  "date": "2026-12-14"
+  "hash": "8a631dc2a0d364476f2932e6584ccbffd4f03496",
+  "date": "2026-12-31"
  },
  "https://signetartists.com/venues/hyatt-centric-downtown-denver/": {
   "hash": "9976397492a203171840512e248239507fca7255",
@@ -516,35 +516,35 @@
   "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/": {
-  "hash": "939523bed433bea341506f1ba337959b2b1031bf",
+  "hash": "915bcb2c1207edb8194fdfbe6a5e454f0c109dca",
   "date": "2026-12-31"
  },
  "https://signetartists.com/weddings/aspen/": {
-  "hash": "da660c2633a352af2b58c6b177e5865330e676be",
+  "hash": "706e5dbe15063735e365c83997ce4f159db6dd04",
   "date": "2026-12-18"
  },
  "https://signetartists.com/weddings/beaver-creek/": {
-  "hash": "5895afee53bfe462d4c72a44c629d9b663248160",
+  "hash": "c39aae6c2fcc4aff52d1d5fcdbafe16c9354cd0c",
   "date": "2026-12-18"
  },
  "https://signetartists.com/weddings/boulder/": {
-  "hash": "825fde50d4c9bcf3f6419c5f92f952b895a17f3b",
+  "hash": "8069bfeac52455d41cbfc93f7e330e99b994df85",
   "date": "2026-12-31"
  },
  "https://signetartists.com/weddings/breckenridge/": {
-  "hash": "6e4ee0b8f79ba19ab2a85e804d1bcaddef14e2ba",
+  "hash": "6a2e61e9ee78f5e549a5df164803cfa94a8a1bf4",
   "date": "2026-12-28"
  },
  "https://signetartists.com/weddings/ceremony/": {
-  "hash": "88c1c29d5434c245dee18561b8d4ceeb24f80fad",
+  "hash": "9ab116542904634aaefd59e845d86024171a5d08",
   "date": "2026-12-28"
  },
  "https://signetartists.com/weddings/ceremony/denver/": {
-  "hash": "c1ba30cf496025b478dc7ec014cbdcc41ec231a1",
+  "hash": "3671ffce40c4c9f5e067bb9cc5abd3227397d66f",
   "date": "2026-12-31"
  },
  "https://signetartists.com/weddings/cocktail-hour/": {
-  "hash": "a13cea34dec75c3c361a6b8123e7c141dd54dee4",
+  "hash": "a5fda3189b10060becb8ff13b43042b01ce9106c",
   "date": "2026-12-27"
  },
  "https://signetartists.com/weddings/cocktail-hour/denver/": {
@@ -556,39 +556,43 @@
   "date": "2026-12-28"
  },
  "https://signetartists.com/weddings/colorado-springs/": {
-  "hash": "cf3f2d4066bb0bdaee45e45a85d87ab2f8f9f626",
+  "hash": "315931df2342ca6b7a7925a56fcdefcd54b1ea68",
+  "date": "2026-12-31"
+ },
+ "https://signetartists.com/weddings/formal-weddings/": {
+  "hash": "a9d751b00d892517aee537d63768401c47e53bbc",
   "date": "2026-12-31"
  },
  "https://signetartists.com/weddings/fort-collins/": {
-  "hash": "657c4f0f79e978475b25421af2e9ab200c4f7178",
+  "hash": "1de40b9089ad6a7f58feefabbb4125d22c71f184",
   "date": "2026-12-31"
  },
  "https://signetartists.com/weddings/jazz-band/": {
-  "hash": "1b243d3dd17d3840cb9669a700afc07eefa5e2f0",
+  "hash": "7db9027c2384cd11625f18a262da34a8d02bdcd1",
   "date": "2026-12-14"
  },
  "https://signetartists.com/weddings/mountain-weekend/": {
-  "hash": "24dffa5845d5f700d292f7ec455bd527f05711cf",
+  "hash": "aac5a5f1174df1bd9e0c5d4fc59456cdaffedbbd",
   "date": "2026-12-18"
  },
  "https://signetartists.com/weddings/rehearsal-dinner/": {
-  "hash": "c07288172f755d38b71fdde358c2e2d1fe1f5c56",
+  "hash": "db80e76e04c601cedf1579d84b2f4069f4d74dc3",
   "date": "2026-12-18"
  },
  "https://signetartists.com/weddings/short-notice/": {
-  "hash": "90e9b8b04c4e934c6ea465e844011897023db891",
+  "hash": "091d590310bf7b55594eb69333d1c253399e8e5d",
   "date": "2026-12-31"
  },
  "https://signetartists.com/weddings/small-weddings/": {
-  "hash": "ff9f6268a2a6d93d723881b7cf7b8d7738b908ec",
+  "hash": "b171f138bdf67590cf141319c74ce0df3dc936d2",
   "date": "2026-12-31"
  },
  "https://signetartists.com/weddings/telluride/": {
-  "hash": "a9941fabc801c853783de3e1052a1c84c658c4ff",
+  "hash": "904aec307fa09f573b2dee6eed4e5f737523977f",
   "date": "2026-12-18"
  },
  "https://signetartists.com/weddings/vail/": {
-  "hash": "1b916f3b6f6a74600022e40230d28cdec55f9d7d",
+  "hash": "fc320a1925af34523b620ee2d38de932e6f33cf7",
   "date": "2026-12-18"
  },
  "https://signetartists.com/video/tejas-singh-life-crime/": {
@@ -804,7 +808,7 @@
   "date": "2026-11-07"
  },
  "https://signetartists.com/sitemap/": {
-  "hash": "57d78f5ba6110dcf030d95b11108a9cac2d55def",
+  "hash": "7dced23e17f8bd3e6a2b5fc80e655921be1fb187",
   "date": "2026-11-10"
  },
  "https://signetartists.com/blog/scott-fowler-joins-signet-artists/": {
@@ -976,8 +980,8 @@
   "date": "2026-12-14"
  },
  "https://signetartists.com/blog/what-is-a-string-quartet/": {
-  "hash": "4f82e7e351c9fb67e585dc7ae7bddd6956892f95",
-  "date": "2026-12-27"
+  "hash": "3c1677d68b09e88e4393de8540cac32c2b77f105",
+  "date": "2026-12-31"
  },
  "https://signetartists.com/blog/jazz-band-instruments/": {
   "hash": "27cdbf8dc07991566cb04a1a7e90cdc4ec3d735d",
